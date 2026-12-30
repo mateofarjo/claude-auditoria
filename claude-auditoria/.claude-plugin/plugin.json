@@ -1,0 +1,9 @@
+{
+  "name": "claude-auditoria",
+  "version": "0.1.0",
+  "description": "Auditoría de proyectos con 5 subagentes de solo lectura (seguridad, integridad de datos, rendimiento, accesibilidad/UX y arquitectura) y la skill /auditoria que consolida el informe.",
+  "author": {
+    "name": "Mateo Farjo"
+  },
+  "license": "MIT"
+}

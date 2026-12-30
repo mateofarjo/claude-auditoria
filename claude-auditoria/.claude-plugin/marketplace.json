@@ -1,0 +1,7 @@
+{
+  "name": "claude-auditoria",
+  "owner": { "name": "Mateo Farjo" },
+  "plugins": [
+    { "name": "claude-auditoria", "source": "./", "description": "Auditoría con 5 subagentes de solo lectura y la skill /auditoria." }
+  ]
+}
